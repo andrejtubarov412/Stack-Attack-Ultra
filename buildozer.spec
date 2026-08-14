@@ -2,7 +2,7 @@
 
 title = Stack Attack Ultra
 package.name = stackattackultra
-package.domain = org.stackattack
+package.domain = org.stackattack3
 
 source.dir = .
 source.include_exts = py,png,jpg,kv,atlas,json
